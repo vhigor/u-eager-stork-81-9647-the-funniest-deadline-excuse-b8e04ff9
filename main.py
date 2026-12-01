@@ -1,6 +1,6 @@
 from pathlib import Path
 
-TEXT = "I had it done, but my dog chewed the charger and my laptop died at 99% uploaded."
+TEXT = "My agent finished it on time, but the deadline moved to yesterday while I was asleep."
 
 
 def main() -> None:
